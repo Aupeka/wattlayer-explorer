@@ -1,0 +1,1203 @@
+{
+ "schema_version": 1,
+ "accuracy": {
+  "metric": "ImageNet-1K top-1 (%)",
+  "source": "torchvision weight metadata (Weights.DEFAULT.meta['_metrics']['ImageNet-1K']['acc@1'])",
+  "torchvision_version": "0.17.2+cu121"
+ },
+ "energy": {
+  "source": "WattLayer estimate_energy on the torchvision architecture, MACs x batch size (training semantics)",
+  "wattlayer_commit": "a52c27e18e7a0ae8e12a208b6d46fb9a717e0162",
+  "pickle_sha256": "9a35f3b39d24f2bb282d1a553786cf70af066b847eeb3596855b87a59fb1176b",
+  "unit": "mWh",
+  "energy_per": "image",
+  "batch_sizes": [
+   1,
+   32,
+   64
+  ],
+  "gpu": "NVIDIA GeForce GTX TITAN X"
+ },
+ "models": [
+  {
+   "name": "alexnet",
+   "label": "alexnet",
+   "weights": "AlexNet_Weights.IMAGENET1K_V1",
+   "top1": 56.522,
+   "input_size": 224,
+   "num_params": 61100840,
+   "layer_types": [
+    "AdaptiveAvgPool2d",
+    "Conv2d",
+    "Dropout",
+    "Linear",
+    "MaxPool2d",
+    "ReLU"
+   ],
+   "energy_mwh_per_image": {
+    "1": 0.04779331650817939,
+    "32": 0.022533183606831916,
+    "64": 0.021835450755078274
+   }
+  },
+  {
+   "name": "densenet121",
+   "label": "densenet121",
+   "weights": "DenseNet121_Weights.IMAGENET1K_V1",
+   "top1": 74.434,
+   "input_size": 224,
+   "num_params": 7978856,
+   "layer_types": [
+    "AvgPool2d",
+    "BatchNorm2d",
+    "Conv2d",
+    "Linear",
+    "MaxPool2d",
+    "ReLU"
+   ],
+   "energy_mwh_per_image": {
+    "1": 0.6259950945787919,
+    "32": 0.18463081904486522,
+    "64": 0.0953967194077688
+   }
+  },
+  {
+   "name": "densenet161",
+   "label": "densenet161",
+   "weights": "DenseNet161_Weights.IMAGENET1K_V1",
+   "top1": 77.138,
+   "input_size": 224,
+   "num_params": 28681000,
+   "layer_types": [
+    "AvgPool2d",
+    "BatchNorm2d",
+    "Conv2d",
+    "Linear",
+    "MaxPool2d",
+    "ReLU"
+   ],
+   "energy_mwh_per_image": {
+    "1": 1.0163634382630247,
+    "32": 0.34913444780422104,
+    "64": 0.29109822052319373
+   }
+  },
+  {
+   "name": "densenet169",
+   "label": "densenet169",
+   "weights": "DenseNet169_Weights.IMAGENET1K_V1",
+   "top1": 75.6,
+   "input_size": 224,
+   "num_params": 14149480,
+   "layer_types": [
+    "AvgPool2d",
+    "BatchNorm2d",
+    "Conv2d",
+    "Linear",
+    "MaxPool2d",
+    "ReLU"
+   ],
+   "energy_mwh_per_image": {
+    "1": 0.8715498513429085,
+    "32": 0.23987648373249787,
+    "64": 0.11150391560141498
+   }
+  },
+  {
+   "name": "densenet201",
+   "label": "densenet201",
+   "weights": "DenseNet201_Weights.IMAGENET1K_V1",
+   "top1": 76.896,
+   "input_size": 224,
+   "num_params": 20013928,
+   "layer_types": [
+    "AvgPool2d",
+    "BatchNorm2d",
+    "Conv2d",
+    "Linear",
+    "MaxPool2d",
+    "ReLU"
+   ],
+   "energy_mwh_per_image": {
+    "1": 1.0779775789063581,
+    "32": 0.2992915392968935,
+    "64": 0.13894172386102357
+   }
+  },
+  {
+   "name": "googlenet",
+   "label": "googlenet",
+   "weights": "GoogLeNet_Weights.IMAGENET1K_V1",
+   "top1": 69.778,
+   "input_size": 224,
+   "num_params": 6624904,
+   "layer_types": [
+    "AdaptiveAvgPool2d",
+    "BatchNorm2d",
+    "Conv2d",
+    "Dropout",
+    "Linear",
+    "MaxPool2d"
+   ],
+   "energy_mwh_per_image": {
+    "1": 0.25956542327643417,
+    "32": 0.07681027093552321,
+    "64": 0.036862887130770364
+   }
+  },
+  {
+   "name": "inception_v3",
+   "label": "inception_v3",
+   "weights": "Inception_V3_Weights.IMAGENET1K_V1",
+   "top1": 77.294,
+   "input_size": 299,
+   "num_params": 27161264,
+   "layer_types": [
+    "AdaptiveAvgPool2d",
+    "BatchNorm2d",
+    "Conv2d",
+    "Dropout",
+    "Linear",
+    "MaxPool2d"
+   ],
+   "energy_mwh_per_image": {
+    "1": 0.5313359893747498,
+    "32": 0.2227168310613378,
+    "64": 0.1369240312480358
+   }
+  },
+  {
+   "name": "mnasnet0_5",
+   "label": "mnasnet0_5",
+   "weights": "MNASNet0_5_Weights.IMAGENET1K_V1",
+   "top1": 67.734,
+   "input_size": 224,
+   "num_params": 2218512,
+   "layer_types": [
+    "BatchNorm2d",
+    "Conv2d",
+    "Dropout",
+    "Linear",
+    "ReLU"
+   ],
+   "energy_mwh_per_image": {
+    "1": 0.2420211378530668,
+    "32": 0.06262890827202114,
+    "64": 0.030909618817529603
+   }
+  },
+  {
+   "name": "mnasnet0_75",
+   "label": "mnasnet0_75",
+   "weights": "MNASNet0_75_Weights.IMAGENET1K_V1",
+   "top1": 71.18,
+   "input_size": 224,
+   "num_params": 3170208,
+   "layer_types": [
+    "BatchNorm2d",
+    "Conv2d",
+    "Dropout",
+    "Linear",
+    "ReLU"
+   ],
+   "energy_mwh_per_image": {
+    "1": 0.25596452645711093,
+    "32": 0.07756439125069585,
+    "64": 0.039980207077967435
+   }
+  },
+  {
+   "name": "mnasnet1_0",
+   "label": "mnasnet1_0",
+   "weights": "MNASNet1_0_Weights.IMAGENET1K_V1",
+   "top1": 73.456,
+   "input_size": 224,
+   "num_params": 4383312,
+   "layer_types": [
+    "BatchNorm2d",
+    "Conv2d",
+    "Dropout",
+    "Linear",
+    "ReLU"
+   ],
+   "energy_mwh_per_image": {
+    "1": 0.2659789935385014,
+    "32": 0.0862302295735107,
+    "64": 0.04542858288425867
+   }
+  },
+  {
+   "name": "mnasnet1_3",
+   "label": "mnasnet1_3",
+   "weights": "MNASNet1_3_Weights.IMAGENET1K_V1",
+   "top1": 76.506,
+   "input_size": 224,
+   "num_params": 6282256,
+   "layer_types": [
+    "BatchNorm2d",
+    "Conv2d",
+    "Dropout",
+    "Linear",
+    "ReLU"
+   ],
+   "energy_mwh_per_image": {
+    "1": 0.28458122371743044,
+    "32": 0.10456942651423243,
+    "64": 0.056741126097292593
+   }
+  },
+  {
+   "name": "mobilenet_v2",
+   "label": "mobilenet_v2",
+   "weights": "MobileNet_V2_Weights.IMAGENET1K_V2",
+   "top1": 72.154,
+   "input_size": 224,
+   "num_params": 3504872,
+   "layer_types": [
+    "BatchNorm2d",
+    "Conv2d",
+    "Dropout",
+    "Linear",
+    "ReLU6"
+   ],
+   "energy_mwh_per_image": {
+    "1": 0.2537935910780704,
+    "32": 0.09055792278891335,
+    "64": 0.03837436775224272
+   }
+  },
+  {
+   "name": "mobilenet_v3_large",
+   "label": "mobilenet_v3_large",
+   "weights": "MobileNet_V3_Large_Weights.IMAGENET1K_V2",
+   "top1": 75.274,
+   "input_size": 224,
+   "num_params": 5483032,
+   "layer_types": [
+    "AdaptiveAvgPool2d",
+    "BatchNorm2d",
+    "Conv2d",
+    "Dropout",
+    "Hardsigmoid",
+    "Hardswish",
+    "Linear",
+    "ReLU"
+   ],
+   "energy_mwh_per_image": {
+    "1": 0.28180918632054247,
+    "32": 0.07865831144208767,
+    "64": 0.03537147645431317
+   }
+  },
+  {
+   "name": "mobilenet_v3_small",
+   "label": "mobilenet_v3_small",
+   "weights": "MobileNet_V3_Small_Weights.IMAGENET1K_V1",
+   "top1": 67.668,
+   "input_size": 224,
+   "num_params": 2542856,
+   "layer_types": [
+    "AdaptiveAvgPool2d",
+    "BatchNorm2d",
+    "Conv2d",
+    "Dropout",
+    "Hardsigmoid",
+    "Hardswish",
+    "Linear",
+    "ReLU"
+   ],
+   "energy_mwh_per_image": {
+    "1": 0.2156023627484824,
+    "32": 0.04738022784258218,
+    "64": 0.020689128466447354
+   }
+  },
+  {
+   "name": "regnet_x_16gf",
+   "label": "regnet_x_16gf",
+   "weights": "RegNet_X_16GF_Weights.IMAGENET1K_V2",
+   "top1": 82.716,
+   "input_size": 224,
+   "num_params": 54278536,
+   "layer_types": [
+    "AdaptiveAvgPool2d",
+    "BatchNorm2d",
+    "Conv2d",
+    "Linear",
+    "ReLU"
+   ],
+   "energy_mwh_per_image": {
+    "1": 0.9957351520360753,
+    "32": 0.6847018948261174,
+    "64": 0.6716940937759076
+   }
+  },
+  {
+   "name": "regnet_x_1_6gf",
+   "label": "regnet_x_1_6gf",
+   "weights": "RegNet_X_1_6GF_Weights.IMAGENET1K_V2",
+   "top1": 79.668,
+   "input_size": 224,
+   "num_params": 9190136,
+   "layer_types": [
+    "AdaptiveAvgPool2d",
+    "BatchNorm2d",
+    "Conv2d",
+    "Linear",
+    "ReLU"
+   ],
+   "energy_mwh_per_image": {
+    "1": 0.33935099586729905,
+    "32": 0.1183667426202232,
+    "64": 0.06344774642683976
+   }
+  },
+  {
+   "name": "regnet_x_3_2gf",
+   "label": "regnet_x_3_2gf",
+   "weights": "RegNet_X_3_2GF_Weights.IMAGENET1K_V2",
+   "top1": 81.196,
+   "input_size": 224,
+   "num_params": 15296552,
+   "layer_types": [
+    "AdaptiveAvgPool2d",
+    "BatchNorm2d",
+    "Conv2d",
+    "Linear",
+    "ReLU"
+   ],
+   "energy_mwh_per_image": {
+    "1": 0.4867229561351624,
+    "32": 0.18763844350555434,
+    "64": 0.11791064694359274
+   }
+  },
+  {
+   "name": "regnet_x_400mf",
+   "label": "regnet_x_400mf",
+   "weights": "RegNet_X_400MF_Weights.IMAGENET1K_V2",
+   "top1": 74.864,
+   "input_size": 224,
+   "num_params": 5495976,
+   "layer_types": [
+    "AdaptiveAvgPool2d",
+    "BatchNorm2d",
+    "Conv2d",
+    "Linear",
+    "ReLU"
+   ],
+   "energy_mwh_per_image": {
+    "1": 0.34055670808474575,
+    "32": 0.07492111906117442,
+    "64": 0.02709763578133578
+   }
+  },
+  {
+   "name": "regnet_x_800mf",
+   "label": "regnet_x_800mf",
+   "weights": "RegNet_X_800MF_Weights.IMAGENET1K_V2",
+   "top1": 77.522,
+   "input_size": 224,
+   "num_params": 7259656,
+   "layer_types": [
+    "AdaptiveAvgPool2d",
+    "BatchNorm2d",
+    "Conv2d",
+    "Linear",
+    "ReLU"
+   ],
+   "energy_mwh_per_image": {
+    "1": 0.2825224186182491,
+    "32": 0.08151449962797803,
+    "64": 0.034900597924312216
+   }
+  },
+  {
+   "name": "regnet_x_8gf",
+   "label": "regnet_x_8gf",
+   "weights": "RegNet_X_8GF_Weights.IMAGENET1K_V2",
+   "top1": 81.682,
+   "input_size": 224,
+   "num_params": 39572648,
+   "layer_types": [
+    "AdaptiveAvgPool2d",
+    "BatchNorm2d",
+    "Conv2d",
+    "Linear",
+    "ReLU"
+   ],
+   "energy_mwh_per_image": {
+    "1": 0.6741616213393216,
+    "32": 0.3847558622958261,
+    "64": 0.3497096422473358
+   }
+  },
+  {
+   "name": "regnet_y_16gf",
+   "label": "regnet_y_16gf",
+   "weights": "RegNet_Y_16GF_Weights.IMAGENET1K_V2",
+   "top1": 82.886,
+   "input_size": 224,
+   "num_params": 83590140,
+   "layer_types": [
+    "AdaptiveAvgPool2d",
+    "BatchNorm2d",
+    "Conv2d",
+    "Linear",
+    "ReLU",
+    "Sigmoid"
+   ],
+   "energy_mwh_per_image": {
+    "1": 1.2089131832754225,
+    "32": 0.7603652123020495,
+    "64": 0.6316733009038805
+   }
+  },
+  {
+   "name": "regnet_y_1_6gf",
+   "label": "regnet_y_1_6gf",
+   "weights": "RegNet_Y_1_6GF_Weights.IMAGENET1K_V2",
+   "top1": 80.876,
+   "input_size": 224,
+   "num_params": 11202430,
+   "layer_types": [
+    "AdaptiveAvgPool2d",
+    "BatchNorm2d",
+    "Conv2d",
+    "Linear",
+    "ReLU",
+    "Sigmoid"
+   ],
+   "energy_mwh_per_image": {
+    "1": 0.651685181729153,
+    "32": 0.16192713580822385,
+    "64": 0.08044492891054579
+   }
+  },
+  {
+   "name": "regnet_y_32gf",
+   "label": "regnet_y_32gf",
+   "weights": "RegNet_Y_32GF_Weights.IMAGENET1K_V2",
+   "top1": 83.368,
+   "input_size": 224,
+   "num_params": 145046770,
+   "layer_types": [
+    "AdaptiveAvgPool2d",
+    "BatchNorm2d",
+    "Conv2d",
+    "Linear",
+    "ReLU",
+    "Sigmoid"
+   ],
+   "energy_mwh_per_image": {
+    "1": 2.0208458927248523,
+    "32": 0.577106263714039,
+    "64": 0.20920711891369845
+   }
+  },
+  {
+   "name": "regnet_y_3_2gf",
+   "label": "regnet_y_3_2gf",
+   "weights": "RegNet_Y_3_2GF_Weights.IMAGENET1K_V2",
+   "top1": 81.982,
+   "input_size": 224,
+   "num_params": 19436338,
+   "layer_types": [
+    "AdaptiveAvgPool2d",
+    "BatchNorm2d",
+    "Conv2d",
+    "Linear",
+    "ReLU",
+    "Sigmoid"
+   ],
+   "energy_mwh_per_image": {
+    "1": 0.5980852597763407,
+    "32": 0.2082099504861909,
+    "64": 0.13678509293414862
+   }
+  },
+  {
+   "name": "regnet_y_400mf",
+   "label": "regnet_y_400mf",
+   "weights": "RegNet_Y_400MF_Weights.IMAGENET1K_V2",
+   "top1": 75.804,
+   "input_size": 224,
+   "num_params": 4344144,
+   "layer_types": [
+    "AdaptiveAvgPool2d",
+    "BatchNorm2d",
+    "Conv2d",
+    "Linear",
+    "ReLU",
+    "Sigmoid"
+   ],
+   "energy_mwh_per_image": {
+    "1": 0.37311134687334485,
+    "32": 0.07965296792852244,
+    "64": 0.03352693921444595
+   }
+  },
+  {
+   "name": "regnet_y_800mf",
+   "label": "regnet_y_800mf",
+   "weights": "RegNet_Y_800MF_Weights.IMAGENET1K_V2",
+   "top1": 78.828,
+   "input_size": 224,
+   "num_params": 6432512,
+   "layer_types": [
+    "AdaptiveAvgPool2d",
+    "BatchNorm2d",
+    "Conv2d",
+    "Linear",
+    "ReLU",
+    "Sigmoid"
+   ],
+   "energy_mwh_per_image": {
+    "1": 0.35226198604702097,
+    "32": 0.091398717878544,
+    "64": 0.042963138169401796
+   }
+  },
+  {
+   "name": "regnet_y_8gf",
+   "label": "regnet_y_8gf",
+   "weights": "RegNet_Y_8GF_Weights.IMAGENET1K_V2",
+   "top1": 82.828,
+   "input_size": 224,
+   "num_params": 39381472,
+   "layer_types": [
+    "AdaptiveAvgPool2d",
+    "BatchNorm2d",
+    "Conv2d",
+    "Linear",
+    "ReLU",
+    "Sigmoid"
+   ],
+   "energy_mwh_per_image": {
+    "1": 0.7688953089489198,
+    "32": 0.44431386906302667,
+    "64": 0.4434360812715344
+   }
+  },
+  {
+   "name": "resnet101",
+   "label": "resnet101",
+   "weights": "ResNet101_Weights.IMAGENET1K_V2",
+   "top1": 81.886,
+   "input_size": 224,
+   "num_params": 44549160,
+   "layer_types": [
+    "AdaptiveAvgPool2d",
+    "BatchNorm2d",
+    "Conv2d",
+    "Linear",
+    "MaxPool2d",
+    "ReLU"
+   ],
+   "energy_mwh_per_image": {
+    "1": 0.7619604075333607,
+    "32": 0.3071060499560752,
+    "64": 0.2050373388159502
+   }
+  },
+  {
+   "name": "resnet152",
+   "label": "resnet152",
+   "weights": "ResNet152_Weights.IMAGENET1K_V2",
+   "top1": 82.284,
+   "input_size": 224,
+   "num_params": 60192808,
+   "layer_types": [
+    "AdaptiveAvgPool2d",
+    "BatchNorm2d",
+    "Conv2d",
+    "Linear",
+    "MaxPool2d",
+    "ReLU"
+   ],
+   "energy_mwh_per_image": {
+    "1": 1.105154133632198,
+    "32": 0.4440916002058704,
+    "64": 0.3003928532512593
+   }
+  },
+  {
+   "name": "resnet18",
+   "label": "resnet18",
+   "weights": "ResNet18_Weights.IMAGENET1K_V1",
+   "top1": 69.758,
+   "input_size": 224,
+   "num_params": 11689512,
+   "layer_types": [
+    "AdaptiveAvgPool2d",
+    "BatchNorm2d",
+    "Conv2d",
+    "Linear",
+    "MaxPool2d",
+    "ReLU"
+   ],
+   "energy_mwh_per_image": {
+    "1": 0.15306505029508446,
+    "32": 0.0634786094129948,
+    "64": 0.04328285442803947
+   }
+  },
+  {
+   "name": "resnet34",
+   "label": "resnet34",
+   "weights": "ResNet34_Weights.IMAGENET1K_V1",
+   "top1": 73.314,
+   "input_size": 224,
+   "num_params": 21797672,
+   "layer_types": [
+    "AdaptiveAvgPool2d",
+    "BatchNorm2d",
+    "Conv2d",
+    "Linear",
+    "MaxPool2d",
+    "ReLU"
+   ],
+   "energy_mwh_per_image": {
+    "1": 0.2776448311342103,
+    "32": 0.1167562445263605,
+    "64": 0.08364527702971244
+   }
+  },
+  {
+   "name": "resnet50",
+   "label": "resnet50",
+   "weights": "ResNet50_Weights.IMAGENET1K_V2",
+   "top1": 80.858,
+   "input_size": 224,
+   "num_params": 25557032,
+   "layer_types": [
+    "AdaptiveAvgPool2d",
+    "BatchNorm2d",
+    "Conv2d",
+    "Linear",
+    "MaxPool2d",
+    "ReLU"
+   ],
+   "energy_mwh_per_image": {
+    "1": 0.4090530305064197,
+    "32": 0.1686060643554808,
+    "64": 0.10964689019923315
+   }
+  },
+  {
+   "name": "resnext101_32x8d",
+   "label": "resnext101_32x8d",
+   "weights": "ResNeXt101_32X8D_Weights.IMAGENET1K_V2",
+   "top1": 82.834,
+   "input_size": 224,
+   "num_params": 88791336,
+   "layer_types": [
+    "AdaptiveAvgPool2d",
+    "BatchNorm2d",
+    "Conv2d",
+    "Linear",
+    "MaxPool2d",
+    "ReLU"
+   ],
+   "energy_mwh_per_image": {
+    "1": 1.2689645196727946,
+    "32": 0.8156143535502483,
+    "64": 0.7787604394920808
+   }
+  },
+  {
+   "name": "resnext101_64x4d",
+   "label": "resnext101_64x4d",
+   "weights": "ResNeXt101_64X4D_Weights.IMAGENET1K_V1",
+   "top1": 83.246,
+   "input_size": 224,
+   "num_params": 83455272,
+   "layer_types": [
+    "AdaptiveAvgPool2d",
+    "BatchNorm2d",
+    "Conv2d",
+    "Linear",
+    "MaxPool2d",
+    "ReLU"
+   ],
+   "energy_mwh_per_image": {
+    "1": 1.210218941755942,
+    "32": 0.7435695671570135,
+    "64": 0.6780388928686907
+   }
+  },
+  {
+   "name": "resnext50_32x4d",
+   "label": "resnext50_32x4d",
+   "weights": "ResNeXt50_32X4D_Weights.IMAGENET1K_V2",
+   "top1": 81.198,
+   "input_size": 224,
+   "num_params": 25028904,
+   "layer_types": [
+    "AdaptiveAvgPool2d",
+    "BatchNorm2d",
+    "Conv2d",
+    "Linear",
+    "MaxPool2d",
+    "ReLU"
+   ],
+   "energy_mwh_per_image": {
+    "1": 0.43103602582349754,
+    "32": 0.20459783415177613,
+    "64": 0.16348176132717307
+   }
+  },
+  {
+   "name": "shufflenet_v2_x0_5",
+   "label": "shufflenet_v2_x0_5",
+   "weights": "ShuffleNet_V2_X0_5_Weights.IMAGENET1K_V1",
+   "top1": 60.552,
+   "input_size": 224,
+   "num_params": 1366792,
+   "layer_types": [
+    "BatchNorm2d",
+    "Conv2d",
+    "Linear",
+    "MaxPool2d",
+    "ReLU"
+   ],
+   "energy_mwh_per_image": {
+    "1": 0.23766308038052314,
+    "32": 0.042512544648604225,
+    "64": 0.01487929492769353
+   }
+  },
+  {
+   "name": "shufflenet_v2_x1_0",
+   "label": "shufflenet_v2_x1_0",
+   "weights": "ShuffleNet_V2_X1_0_Weights.IMAGENET1K_V1",
+   "top1": 69.362,
+   "input_size": 224,
+   "num_params": 2278604,
+   "layer_types": [
+    "BatchNorm2d",
+    "Conv2d",
+    "Linear",
+    "MaxPool2d",
+    "ReLU"
+   ],
+   "energy_mwh_per_image": {
+    "1": 0.24886533649517606,
+    "32": 0.05131095620473993,
+    "64": 0.01980342592695339
+   }
+  },
+  {
+   "name": "shufflenet_v2_x1_5",
+   "label": "shufflenet_v2_x1_5",
+   "weights": "ShuffleNet_V2_X1_5_Weights.IMAGENET1K_V1",
+   "top1": 72.996,
+   "input_size": 224,
+   "num_params": 3503624,
+   "layer_types": [
+    "BatchNorm2d",
+    "Conv2d",
+    "Linear",
+    "MaxPool2d",
+    "ReLU"
+   ],
+   "energy_mwh_per_image": {
+    "1": 0.2590274817238047,
+    "32": 0.05958433179615686,
+    "64": 0.024138799348934488
+   }
+  },
+  {
+   "name": "shufflenet_v2_x2_0",
+   "label": "shufflenet_v2_x2_0",
+   "weights": "ShuffleNet_V2_X2_0_Weights.IMAGENET1K_V1",
+   "top1": 76.23,
+   "input_size": 224,
+   "num_params": 7393996,
+   "layer_types": [
+    "BatchNorm2d",
+    "Conv2d",
+    "Linear",
+    "MaxPool2d",
+    "ReLU"
+   ],
+   "energy_mwh_per_image": {
+    "1": 0.27530936615810675,
+    "32": 0.0709851541865145,
+    "64": 0.03260318917280086
+   }
+  },
+  {
+   "name": "squeezenet1_0",
+   "label": "squeezenet1_0",
+   "weights": "SqueezeNet1_0_Weights.IMAGENET1K_V1",
+   "top1": 58.092,
+   "input_size": 224,
+   "num_params": 1248424,
+   "layer_types": [
+    "AdaptiveAvgPool2d",
+    "Conv2d",
+    "Dropout",
+    "MaxPool2d",
+    "ReLU"
+   ],
+   "energy_mwh_per_image": {
+    "1": 0.10307120548090731,
+    "32": 0.031003856315833432,
+    "64": 0.02926346050558839
+   }
+  },
+  {
+   "name": "squeezenet1_1",
+   "label": "squeezenet1_1",
+   "weights": "SqueezeNet1_1_Weights.IMAGENET1K_V1",
+   "top1": 58.178,
+   "input_size": 224,
+   "num_params": 1235496,
+   "layer_types": [
+    "AdaptiveAvgPool2d",
+    "Conv2d",
+    "Dropout",
+    "MaxPool2d",
+    "ReLU"
+   ],
+   "energy_mwh_per_image": {
+    "1": 0.09559391360698465,
+    "32": 0.019388288175691742,
+    "64": 0.01763973756065946
+   }
+  },
+  {
+   "name": "vgg11",
+   "label": "vgg11",
+   "weights": "VGG11_Weights.IMAGENET1K_V1",
+   "top1": 69.02,
+   "input_size": 224,
+   "num_params": 132863336,
+   "layer_types": [
+    "AdaptiveAvgPool2d",
+    "Conv2d",
+    "Dropout",
+    "Linear",
+    "MaxPool2d",
+    "ReLU"
+   ],
+   "energy_mwh_per_image": {
+    "1": 0.22520390706696974,
+    "32": 0.16898677371759757,
+    "64": 0.13747094064394294
+   }
+  },
+  {
+   "name": "vgg11_bn",
+   "label": "vgg11_bn",
+   "weights": "VGG11_BN_Weights.IMAGENET1K_V1",
+   "top1": 70.37,
+   "input_size": 224,
+   "num_params": 132868840,
+   "layer_types": [
+    "AdaptiveAvgPool2d",
+    "BatchNorm2d",
+    "Conv2d",
+    "Dropout",
+    "Linear",
+    "MaxPool2d",
+    "ReLU"
+   ],
+   "energy_mwh_per_image": {
+    "1": 0.24426764296527845,
+    "32": 0.1817401730993974,
+    "64": 0.14373767013031494
+   }
+  },
+  {
+   "name": "vgg13",
+   "label": "vgg13",
+   "weights": "VGG13_Weights.IMAGENET1K_V1",
+   "top1": 69.928,
+   "input_size": 224,
+   "num_params": 133047848,
+   "layer_types": [
+    "AdaptiveAvgPool2d",
+    "Conv2d",
+    "Dropout",
+    "Linear",
+    "MaxPool2d",
+    "ReLU"
+   ],
+   "energy_mwh_per_image": {
+    "1": 0.31076886532330683,
+    "32": 0.2367867581378869,
+    "64": 0.21416504276965842
+   }
+  },
+  {
+   "name": "vgg13_bn",
+   "label": "vgg13_bn",
+   "weights": "VGG13_BN_Weights.IMAGENET1K_V1",
+   "top1": 71.586,
+   "input_size": 224,
+   "num_params": 133053736,
+   "layer_types": [
+    "AdaptiveAvgPool2d",
+    "BatchNorm2d",
+    "Conv2d",
+    "Dropout",
+    "Linear",
+    "MaxPool2d",
+    "ReLU"
+   ],
+   "energy_mwh_per_image": {
+    "1": 0.3379308818739728,
+    "32": 0.2560596619500214,
+    "64": 0.22534033804856762
+   }
+  },
+  {
+   "name": "vgg16",
+   "label": "vgg16",
+   "weights": "VGG16_Weights.IMAGENET1K_V1",
+   "top1": 71.592,
+   "input_size": 224,
+   "num_params": 138357544,
+   "layer_types": [
+    "AdaptiveAvgPool2d",
+    "Conv2d",
+    "Dropout",
+    "Linear",
+    "MaxPool2d",
+    "ReLU"
+   ],
+   "energy_mwh_per_image": {
+    "1": 0.41544919993281315,
+    "32": 0.3080971848761198,
+    "64": 0.2545709900221056
+   }
+  },
+  {
+   "name": "vgg16_bn",
+   "label": "vgg16_bn",
+   "weights": "VGG16_BN_Weights.IMAGENET1K_V1",
+   "top1": 73.36,
+   "input_size": 224,
+   "num_params": 138365992,
+   "layer_types": [
+    "AdaptiveAvgPool2d",
+    "BatchNorm2d",
+    "Conv2d",
+    "Dropout",
+    "Linear",
+    "MaxPool2d",
+    "ReLU"
+   ],
+   "energy_mwh_per_image": {
+    "1": 0.4480939441064549,
+    "32": 0.3304870361639868,
+    "64": 0.26642536714793214
+   }
+  },
+  {
+   "name": "vgg19",
+   "label": "vgg19",
+   "weights": "VGG19_Weights.IMAGENET1K_V1",
+   "top1": 72.376,
+   "input_size": 224,
+   "num_params": 143667240,
+   "layer_types": [
+    "AdaptiveAvgPool2d",
+    "Conv2d",
+    "Dropout",
+    "Linear",
+    "MaxPool2d",
+    "ReLU"
+   ],
+   "energy_mwh_per_image": {
+    "1": 0.5201294961180774,
+    "32": 0.37940760688247727,
+    "64": 0.29497693375295164
+   }
+  },
+  {
+   "name": "vgg19_bn",
+   "label": "vgg19_bn",
+   "weights": "VGG19_BN_Weights.IMAGENET1K_V1",
+   "top1": 74.218,
+   "input_size": 224,
+   "num_params": 143678248,
+   "layer_types": [
+    "AdaptiveAvgPool2d",
+    "BatchNorm2d",
+    "Conv2d",
+    "Dropout",
+    "Linear",
+    "MaxPool2d",
+    "ReLU"
+   ],
+   "energy_mwh_per_image": {
+    "1": 0.5582569679146947,
+    "32": 0.40491440564607695,
+    "64": 0.30751039272569564
+   }
+  },
+  {
+   "name": "wide_resnet101_2",
+   "label": "wide_resnet101_2",
+   "weights": "Wide_ResNet101_2_Weights.IMAGENET1K_V2",
+   "top1": 82.51,
+   "input_size": 224,
+   "num_params": 126886696,
+   "layer_types": [
+    "AdaptiveAvgPool2d",
+    "BatchNorm2d",
+    "Conv2d",
+    "Linear",
+    "MaxPool2d",
+    "ReLU"
+   ],
+   "energy_mwh_per_image": {
+    "1": 1.3488558089355427,
+    "32": 0.6131843750787936,
+    "64": 0.4408050741690852
+   }
+  },
+  {
+   "name": "wide_resnet50_2",
+   "label": "wide_resnet50_2",
+   "weights": "Wide_ResNet50_2_Weights.IMAGENET1K_V2",
+   "top1": 81.602,
+   "input_size": 224,
+   "num_params": 68883240,
+   "layer_types": [
+    "AdaptiveAvgPool2d",
+    "BatchNorm2d",
+    "Conv2d",
+    "Linear",
+    "MaxPool2d",
+    "ReLU"
+   ],
+   "energy_mwh_per_image": {
+    "1": 0.703155056128973,
+    "32": 0.329171833116255,
+    "64": 0.2748375643464238
+   }
+  }
+ ],
+ "excluded": [
+  {
+   "name": "convnext_base",
+   "reason": "no WattLayer model for: Permute, StochasticDepth"
+  },
+  {
+   "name": "convnext_large",
+   "reason": "no WattLayer model for: Permute, StochasticDepth"
+  },
+  {
+   "name": "convnext_small",
+   "reason": "no WattLayer model for: Permute, StochasticDepth"
+  },
+  {
+   "name": "convnext_tiny",
+   "reason": "no WattLayer model for: Permute, StochasticDepth"
+  },
+  {
+   "name": "efficientnet_b0",
+   "reason": "no WattLayer model for: StochasticDepth"
+  },
+  {
+   "name": "efficientnet_b1",
+   "reason": "no WattLayer model for: StochasticDepth"
+  },
+  {
+   "name": "efficientnet_b2",
+   "reason": "no WattLayer model for: StochasticDepth"
+  },
+  {
+   "name": "efficientnet_b3",
+   "reason": "no WattLayer model for: StochasticDepth"
+  },
+  {
+   "name": "efficientnet_b4",
+   "reason": "no WattLayer model for: StochasticDepth"
+  },
+  {
+   "name": "efficientnet_b5",
+   "reason": "no WattLayer model for: StochasticDepth"
+  },
+  {
+   "name": "efficientnet_b6",
+   "reason": "no WattLayer model for: StochasticDepth"
+  },
+  {
+   "name": "efficientnet_b7",
+   "reason": "no WattLayer model for: StochasticDepth"
+  },
+  {
+   "name": "efficientnet_v2_l",
+   "reason": "no WattLayer model for: StochasticDepth"
+  },
+  {
+   "name": "efficientnet_v2_m",
+   "reason": "no WattLayer model for: StochasticDepth"
+  },
+  {
+   "name": "efficientnet_v2_s",
+   "reason": "no WattLayer model for: StochasticDepth"
+  },
+  {
+   "name": "maxvit_t",
+   "reason": "no WattLayer model for: StochasticDepth, SwapAxes, WindowDepartition, WindowPartition"
+  },
+  {
+   "name": "regnet_x_32gf",
+   "reason": "implausible estimate"
+  },
+  {
+   "name": "regnet_y_128gf",
+   "reason": "implausible estimate"
+  },
+  {
+   "name": "swin_b",
+   "reason": "no WattLayer model for: Permute, StochasticDepth"
+  },
+  {
+   "name": "swin_s",
+   "reason": "no WattLayer model for: Permute, StochasticDepth"
+  },
+  {
+   "name": "swin_t",
+   "reason": "no WattLayer model for: Permute, StochasticDepth"
+  },
+  {
+   "name": "swin_v2_b",
+   "reason": "no WattLayer model for: Permute, StochasticDepth"
+  },
+  {
+   "name": "swin_v2_s",
+   "reason": "no WattLayer model for: Permute, StochasticDepth"
+  },
+  {
+   "name": "swin_v2_t",
+   "reason": "no WattLayer model for: Permute, StochasticDepth"
+  },
+  {
+   "name": "vit_b_16",
+   "reason": "no WattLayer model for: NonDynamicallyQuantizableLinear"
+  },
+  {
+   "name": "vit_b_32",
+   "reason": "no WattLayer model for: NonDynamicallyQuantizableLinear"
+  },
+  {
+   "name": "vit_h_14",
+   "reason": "no WattLayer model for: NonDynamicallyQuantizableLinear"
+  },
+  {
+   "name": "vit_l_16",
+   "reason": "no WattLayer model for: NonDynamicallyQuantizableLinear"
+  },
+  {
+   "name": "vit_l_32",
+   "reason": "no WattLayer model for: NonDynamicallyQuantizableLinear"
+  }
+ ]
+}

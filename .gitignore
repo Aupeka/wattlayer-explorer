@@ -1,0 +1,10 @@
+# Only the files needed to serve the site are versioned.
+/*
+!/.gitignore
+!/.nojekyll
+!/README.md
+!/index.html
+!/css/
+!/js/
+!/img/
+!/data/
